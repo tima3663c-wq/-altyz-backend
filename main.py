@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 import aiosqlite, hashlib, hmac, json, os, time, urllib.parse
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "ВСТАВЬ_ТОКЕН_СЮДА")
-DB = "game.db"
+DB = "/data/game.db"
 
 app = FastAPI()
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
